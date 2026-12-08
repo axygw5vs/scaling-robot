@@ -1,24 +1,19 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-	<channel>
-		<title></title>
-		<link>http://localhost:1313/</link>
-		<description>Recent content on </description>
-		<generator>Hugo</generator>
-		<language>en</language>
-		
-		
-		
-		
-			<lastBuildDate>Mon, 30 Nov 2026 14:36:53 +0000</lastBuildDate>
-		
-			<atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
-			<item>
-				<title>First Post</title>
-				<link>http://localhost:1313/posts/first-post/</link>
-				<pubDate>Mon, 30 Nov 2026 14:36:53 +0000</pubDate>
-				<guid>http://localhost:1313/posts/first-post/</guid>
-				<description></description>
-			</item>
-	</channel>
+  <channel>
+    <title></title>
+    <link>/</link>
+    <description>Recent content on </description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Mon, 30 Nov 2026 14:36:53 +0000</lastBuildDate>
+    <atom:link href="/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>به فروشگاه دست سازه های من خوش آمدید</title>
+      <link>/posts/first-post/</link>
+      <pubDate>Mon, 30 Nov 2026 14:36:53 +0000</pubDate>
+      <guid>/posts/first-post/</guid>
+      <description>&lt;p&gt;##اینجا مجموعه ای از محصولات دست ساز ، خلاقانه و خاص را با دقت و ظریف کاری فراوان آماده می کنیم&#xA;##هر محصول ساخته شده ، می تواند یک انتخاب زیبا برای خودتان یا هدیه ای خاص و متفاوت برای عزیزانتان باشد&#xA;##حالا چرا محصولات دست ساز؟&#xA;چون محصولات دست‌ساز فقط یک کالا نیستند هر کدام داستان،  زمان و سلیقه ی سازنده را در خودشان دارند&#xA;##من تلاش می کنم که محصولاتی زیبا ، کاربردی و با کیفیت بسازم و آماده کنم که حس خوبی به شما بدهند&#xA;##در این فروشگاه چه چیز هایی پیدا می کنید؟&#xA;محصولات دست ساز و تزئینی _ هدیه های خاص و متفاوت _ کار های هنری با طراحی خلاقانه _ در صورت امکان هم ، سفارش های اختصاصی&#xA;##اگر درباره ی محصولی سوال دارید یا سفارش خاصی مد نظرتان است ، میتوانید از طریق راه ارتباطی فروشگاه با من در تماس باشید&#xA;#09021247164&lt;/p&gt;</description>
+    </item>
+  </channel>
 </rss>
