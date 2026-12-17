@@ -2,9 +2,13 @@
 title: دستبند مشکی و صورتی
 date: 2026-12-16 19:36:00 +0330
 draft: false
----
 
-![دستبند مشکی و صورتی](bracelet-black-pink.webp)
+
+![دستبند مشکی](/scaling-robot/images/۲۰۲۶۱۲۱۳_۱۸۴۲۵۰.jpg)
+
+
+
+
 
 **مشخصات محصول:**
 
