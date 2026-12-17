@@ -4,7 +4,8 @@ date: 2026-12-16 19:36:00 +0330
 draft: false
 ---
 
-   ![دستبند مشکی و صورتی](/scaling-robot/images/۲۰۲۶۱۲۱۷_۱۳۰۴۲۹.jpg)
+![دستبند مشکی و صورتی](/scaling-robot/images/۲۰۲۶۱۲۱۳_۱۳۰۴۲۹.jpg)
+
 
 
 
